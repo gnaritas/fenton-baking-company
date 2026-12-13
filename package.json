@@ -1,0 +1,9 @@
+{
+  "name": "fenton-baking-company",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fenton Baking Company — bakery, 1459 N. LeRoy St., Fenton MI. Static site + contact relay.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

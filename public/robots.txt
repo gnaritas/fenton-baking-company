@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://fenton-baking-company-demo.up.railway.app/sitemap.xml

@@ -1,0 +1,29 @@
+{
+ "slug": "fenton-baking-company",
+ "biz": "Fenton Baking Company",
+ "source": "facebook-page",
+ "source_url": "https://www.facebook.com/profile.php?id=61583541880832",
+ "harvested": "2026-12-13T08:41:00-0800",
+ "note": "Shop's own graphics harvested from its Facebook page via browser lane (curl is IP-blocked). Pre-open shop: NO finished-product/storefront/interior photos exist anywhere yet; these two are brand graphics (logo + opening-menu card), not food photography. Family/storefront snapshots and renovation shots reviewed but not used (people, faces, construction state). Photos-first pitch gate: HOLD until 3+ real photos exist.",
+ "count": 2,
+ "photos": [
+  {
+   "file": "public/assets/shop/fenton-baking-company-logo.jpg",
+   "src_id": "825351573",
+   "bytes": 36460,
+   "w": 414,
+   "h": 414,
+   "sha256": "9380af1bf7c1bccd3ea25a7debc59ff3ad5d9032485445d296007031d9977a6b",
+   "alt": "Fenton Baking Company logo: circular emblem, wheat stalks, rolling pin, EST. 2025, GOOD THINGS RISE HERE."
+  },
+  {
+   "file": "public/assets/shop/fenton-baking-company-opening-menu.jpg",
+   "src_id": "935659956",
+   "bytes": 29010,
+   "w": 414,
+   "h": 414,
+   "sha256": "aaf7c47a9e5314de9668aced15ad11c0467a80ac84b324a86c851c411e11fda7",
+   "alt": "Fenton Baking Company opening menu card, EST. 2025 banner, two columns of baked goods and prices."
+  }
+ ]
+}

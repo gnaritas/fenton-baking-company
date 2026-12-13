@@ -1,0 +1,123 @@
+/* Fenton Baking Company — hand-rolled, no framework. Warm artisan bakery: brown ink, cream paper, gold wheat, olive, brick. */
+:root{
+  --brown:#33241a; --brown-deep:#241811; --cream:#f8f2e7; --paper:#fdfaf3;
+  --gold:#c2953f; --gold-soft:#d9b877; --olive:#6f7d3f; --brick:#a8503a;
+  --ink:#2c2118; --ink-soft:#6b5d4d; --line:#e5d9c3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--olive)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{position:static;display:inline-block;margin:8px}
+
+/* header */
+.top{background:var(--cream);border-bottom:2px solid var(--gold-soft)}
+.topwrap{display:flex;align-items:center;gap:20px;padding:12px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-family:Georgia,"Iowan Old Style","Times New Roman",serif;
+  font-size:1.28rem;font-weight:700;color:var(--brown-deep);text-decoration:none}
+.brand .mark{width:46px;height:46px;flex:none;border-radius:50%}
+.nav{display:flex;gap:2px;flex-wrap:wrap;margin-left:auto}
+.nav a{padding:7px 10px;border-radius:8px;text-decoration:none;color:var(--ink-soft);font-size:.93rem}
+.nav a:hover{background:#efe4cd;color:var(--brown-deep)}
+.nav a.on{color:var(--brown-deep);font-weight:600;background:#ecdfc4}
+.btn{display:inline-block;background:var(--brick);color:#fdf6ec;text-decoration:none;
+  padding:10px 18px;border-radius:9px;font-weight:600;font-size:.98rem;border:1px solid #8c3f2d}
+.btn:hover{background:#8c3f2d}
+.btn.ghost{background:transparent;color:var(--brown);border:1.5px solid var(--brown)}
+.btn.ghost:hover{background:var(--brown);color:var(--cream)}
+.btn.gold{background:var(--gold);border-color:#9d772e}
+.btn.gold:hover{background:#9d772e}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--cream) 0%,var(--paper) 100%);border-bottom:1px solid var(--line)}
+.herowrap{max-width:1040px;margin:0 auto;padding:52px 20px 44px;text-align:center}
+.kicker{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brick);font-weight:700;margin:0 0 16px}
+h1{font-family:Georgia,"Iowan Old Style",serif;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.06;
+  margin:0 auto 16px;color:var(--brown-deep);font-weight:700;max-width:16em}
+.hero p.lede{font-size:1.12rem;color:var(--ink-soft);margin:0 auto 24px;max-width:38em}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+
+/* opening strip */
+.open-strip{background:var(--brown-deep);color:#f3e9d6}
+.open-strip .wrap{display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:center;padding:13px 20px;font-size:.95rem;text-align:center}
+.open-strip b{color:var(--gold-soft);font-weight:600}
+
+/* sections */
+section{padding:50px 0}
+section.alt{background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-family:Georgia,"Iowan Old Style",serif;font-size:1.85rem;line-height:1.15;margin:0 0 10px;color:var(--brown-deep)}
+h3{font-family:Georgia,"Iowan Old Style",serif;font-size:1.2rem;margin:26px 0 8px;color:var(--brown)}
+.sect-head{max-width:46em}
+.sect-head p{color:var(--ink-soft);margin:6px 0 0}
+.rise{width:70px;height:3px;background:var(--gold);border:0;margin:14px 0 22px;border-radius:2px}
+.wheat{color:var(--gold);letter-spacing:.35em;font-size:.9rem}
+
+/* menu lists */
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 46px;margin-top:10px}
+.menu-grid ul{list-style:none;margin:0;padding:0}
+.menu-grid li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dotted var(--line)}
+.menu-grid li b{font-weight:600;color:var(--brown-deep)}
+.menu-grid li span.pr{white-space:nowrap;color:var(--brick);font-weight:600}
+.menu-grid li small{display:block;color:var(--ink-soft);font-weight:400}
+.mgroup{margin-top:30px}
+.mgroup h3{margin-top:0}
+.note{font-size:.92rem;color:var(--ink-soft);font-style:italic}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin-top:0}
+.card p{margin:0;color:var(--ink-soft);font-size:.97rem}
+.card .tag{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--olive);font-weight:700}
+
+/* logo panel */
+.logo-panel{display:flex;justify-content:center;margin:26px 0 6px}
+.logo-panel img{width:220px;height:220px;border-radius:50%}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+.fact{background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.fact b{display:block;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brick);margin-bottom:4px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:24px}
+.map-box{border:1px solid var(--line);border-radius:12px;overflow:hidden;min-height:340px}
+.map-box iframe{width:100%;height:340px;border:0;display:block}
+form.contact{display:grid;gap:12px}
+form.contact label{font-weight:600;font-size:.92rem;color:var(--brown-deep)}
+form.contact input,form.contact textarea{width:100%;padding:11px 12px;border:1px solid var(--line);
+  border-radius:9px;background:#fff;font:inherit}
+form.contact input:focus,form.contact textarea:focus{outline:2px solid var(--gold-soft)}
+form.contact textarea{min-height:120px;resize:vertical}
+.fine{font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{margin-top:8px}
+.faq dt{font-weight:700;color:var(--brown-deep);margin-top:18px}
+.faq dd{margin:4px 0 0;color:var(--ink-soft)}
+
+/* preorder boxes */
+.boxes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:24px}
+.box{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:10px;padding:18px}
+.box h3{margin:0 0 6px}
+.box p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.box .pr{color:var(--brick);font-weight:700}
+
+/* footer */
+footer{background:var(--brown-deep);color:#eee2cc;margin-top:20px}
+footer .wrap{padding:38px 20px 30px;display:grid;gap:8px}
+footer .fname{font-family:Georgia,serif;font-size:1.25rem;color:#fff;font-weight:700}
+footer a{color:var(--gold-soft)}
+.footline{font-size:.9rem;opacity:.92}
+.footrules{font-size:.8rem;opacity:.72;margin-top:10px}
+
+@media(max-width:860px){
+  .herowrap{padding:36px 20px}
+  .cards,.boxes,.menu-grid,.contact-grid,.facts{grid-template-columns:1fr}
+  .nav{margin-left:0;width:100%;order:3}
+}
