@@ -8,7 +8,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);
   font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased}
+  -webkit-font-smoothing:antialiased;display:flex;flex-direction:column;min-height:100vh}
 img{max-width:100%;display:block}
 a{color:var(--olive)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
@@ -110,7 +110,7 @@ form.contact textarea{min-height:120px;resize:vertical}
 .box .pr{color:var(--brick);font-weight:700}
 
 /* footer */
-footer{background:var(--brown-deep);color:#eee2cc;margin-top:20px}
+footer{background:var(--brown-deep);color:#eee2cc;margin-top:auto}
 footer .wrap{padding:38px 20px 30px;display:grid;gap:8px}
 footer .fname{font-family:Georgia,serif;font-size:1.25rem;color:#fff;font-weight:700}
 footer a{color:var(--gold-soft)}
